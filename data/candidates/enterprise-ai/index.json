@@ -1,8 +1,8 @@
 {
-  "lastRunId": "file-2026-12-10T16:41:37.969Z",
-  "generatedAt": "2026-12-10T16:41:37.969Z",
+  "lastRunId": "file-2026-12-11T17:55:52.075Z",
+  "generatedAt": "2026-12-11T17:55:52.075Z",
   "source": "rss+radar",
-  "errorsCount": 4,
+  "errorsCount": 3,
   "poolSize": 200,
-  "added": 50
+  "added": 60
 }
